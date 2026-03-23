@@ -315,3 +315,6 @@ For questions or suggestions regarding this project, please open an issue in the
 ---
 
 > 💡 **Pro Tip**: This project demonstrates advanced AI/ML skills for environmental applications, perfect for data science and smart cities roles!
+=======
+# air-quality-prediction
+>>>>>>> 513a945eeb2634bf0db8bc14ee3b7b335f2bfc84
